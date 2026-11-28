@@ -367,6 +367,17 @@ function initNavigation() {
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
   });
+
+  // Tombol tautan cepat di footer menuju tab referensi
+  const btnFooterRef = document.getElementById("btn-footer-referensi");
+  if (btnFooterRef) {
+    btnFooterRef.addEventListener("click", () => {
+      const refTab = document.querySelector('.nav-tab[data-target="referensi-section"]');
+      if (refTab) {
+        refTab.click();
+      }
+    });
+  }
 }
 
 // 2. Render Kartu Gejala dengan Radio Buttons Segmented
